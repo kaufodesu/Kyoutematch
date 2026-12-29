@@ -1,0 +1,29 @@
+{
+  "name": "共テマッチ",
+  "short_name": "共テマッチ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#095fc5",
+  "background_color": "#f2f8ff",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
